@@ -5,7 +5,7 @@
 
 
 ## Example 1: WearML for a native application
-This example will guide you on how to create a WearML file in order to modify WearHF's overlay system.
+This example will guide you on how to create a WearML file in order to modify WearHF's overlay system. This guide will use RealWear's RWExplorer in order to create a WearML file.
 
 ## Example 2: Speech Enable your native application
 This example will guide you on how to embed WearHF tag's in your android layouts file in order to control the speech recogniser. This example will use Android Studio in order to build a native application.
