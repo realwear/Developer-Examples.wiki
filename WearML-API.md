@@ -29,7 +29,7 @@ Each WearML file must contain the following items in the first few lines:
  ```
 
 ### Package Name 
- 	The package name refers to the full package name of the application being modified.  
+The package name refers to the full package name of the application being modified.  
 
 ### Language 
 The language code for the modifications included in the file.  
