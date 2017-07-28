@@ -39,3 +39,13 @@ This parameter allows different modification files to be applied per language, a
 Many applications in a simple package name can have multiple screens. The uniqueIdentifier is used to link a particular screen with this particular WearML file. 
 The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the contentDescription, id or text fields of the UI tree. 
 
+    ### Example
+ ```xml
+<WearML> 
+    <Package>package.name.of.application.to.be.modified</Package> 
+    <Language>en_US</Language> 
+    <UniqueIdentifier id="button1"/> 
+           
+     <View id="button1" type="android.widget.button" /> 
+</WearML> 
+ ```
