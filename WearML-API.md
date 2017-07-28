@@ -14,3 +14,28 @@ An anchored node is one that directly corresponds to an on-screen user interface
  
 ## Floating Nodes 
 A floating node is one that does not correspond to an item in the UI tree. A floating node represents a mouseclick at a particular point on the screen. 
+
+## Binding WearML to Application
+Each WearML file must contain the following items in the first few lines: 
+ ```xml
+<WearML> 
+    <Package>package.name.of.application.to.be.modified</Package> 
+    <Language>en_US</Language> 
+    <UniqueIdentifier content_description=“key_words"/> 
+           
+     …insert UI changes here as a list of UI nodes to change…        
+   
+</WearML> 
+ ```
+
+### Package Name 
+ 	The package name refers to the full package name of the application being modified.  
+
+### Language 
+The language code for the modifications included in the file.  
+This parameter allows different modification files to be applied per language, allowing WearML to be localized. If alternative languages are used but no other WearML language files are found, the first WearML will be used. 
+ 
+### UniqueIdentifier 
+Many applications in a simple package name can have multiple screens. The uniqueIdentifier is used to link a particular screen with this particular WearML file. 
+The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the contentDescription, id or text fields of the UI tree. 
+
