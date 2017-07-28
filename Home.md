@@ -1,7 +1,10 @@
 # WearHF
+WearHF is an insightful new approach to running Android applications. It is essentially a system service, buried into the heart of the Android operating system that sits in-between the Android OS and its applications.
 
+WearHF is designed to automatically examine all applications at runtime, extract information about user controls as they appear on the screen, and translate these into hands-free actions such as speech or head-gesture controls. All of this happens seamlessly, at lightning speed, and without the application developer having to know anything about speech recognition or gesture engines. All buttons, menus, checkboxes and other clickable user interface components that appear on a screen are automatically interrogated and their names extracted at runtime. These names are fed into the always-on speech recognizer.
 
 # WearML
+WearML is a high level mark up language use by WearHF in order to override speech commands and it customise the WearHF overlays. WearML gives the developer greater control over the user interface– additional captions or hints can be overlaid onto any application, with a great deal of artistic control, to indicate to the user which controls are speech enabled
 
 
 ## Example 1: WearML for a native application
