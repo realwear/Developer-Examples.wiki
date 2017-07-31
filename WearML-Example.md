@@ -13,7 +13,8 @@ In order to install this example you will need the RWExplorer application runnin
 
 ## Task 2
 ### Create WearML File
-             1.Click the WearML icon inside RWExplorer ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/wearml_icon.PNG)
+
+             1. Click the WearML icon inside RWExplorer ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/wearml_icon.PNG)
    <br>      2. Click Capture ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/wearml_editor.PNG) 
    <br>      3. Save the file as "example" ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/save_sample.PNG) 
    <br>      3. Double click the "example.xml" inside RWExplorer. This will then open the file in a text editor.
