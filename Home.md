@@ -1,12 +1,25 @@
 # Contents 
 
-  - #### Introduction
-  - #### WearHF
-    - ##### Introduction 
-        - ##### Examples
-        - ##### API 
-  - #### WearML
-    - ##### Example
+  - ### Introduction
+  - ### WearHF
+    - #### Introduction 
+    - #### API 
+  - ### WearML
+    - #### Introduction 
+    - #### API 
+  - ### Examples
+       - #### WearML
+            - ##### Speech Enable
+       - #### Java - Android Studio
+            - ##### Speech Enable your native application using WearHF
+            - ##### Open Document
+            - ##### Open Movie
+            - ##### Broadcast Speech Commands
+            - ##### Using Camera Application
+            - ##### Using Barcode Application
+            - ##### TTS (Text to Speech)
+            - ##### Dictation
+            - ##### Mute Microphone
 
 # Introduction
 
