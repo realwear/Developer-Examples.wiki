@@ -1,8 +1,8 @@
 # Contents 
-1. f
-⋅⋅* Introduction
-⋅⋅* WearHF
-⋅⋅* WearML
+
+* Introduction
+* WearHF
+* WearML
 
 # Introduction
 
