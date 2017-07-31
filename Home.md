@@ -10,10 +10,10 @@ Using WearML on a specific application can turn it from a clumsy-to-use applicat
 WearML does not require any application source code to be modified and does not change the original application in anyway. It is simply a set of hints and directives allowing the WearHF system to operate effectively. 
 
 
-## [Example 1: WearML for a native application](https://github.com/realwear/WearML-Example)
+## [Example 1: WearML for a native application](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
 This example will guide you on how to create a WearML file in order to modify WearHF's overlay system. This guide will use RealWear's RWExplorer in order to create a WearML file.
 
-## [Example 2: Speech Enable your native application](https://github.com/realwear/WearHF-Example)
+## [Example 2: Speech Enable your native application](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
 This example will guide you on how to embed WearHF tag's in your android layouts file in order to control the speech recogniser. This example will use Android Studio in order to build a native application.
 
 ## Example 3: Open Document 
