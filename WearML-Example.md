@@ -4,8 +4,9 @@ This example will show you how to speech enable an application with WearML.
 ## Task 1
 ### Install Test Application
 In order to install this example you will need the RWExplorer application running on your computer. 
-   <br>      1. Click the Clone or download button and the top of this page and then click download as '.zip'
-        ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/download.PNG)
+   <br>      1. Download (WearML.apk)[https://github.com/realwear/WML-HTML-Example/raw/master/WearML%20Example/Wearml%20Example.apk]
+             2. Install application dragging apk into RWExplorer ![alt text](https://github.com/realwear/WML-HTML-Example/raw/master/images/image007.png)
+             3. From here you will be presented with a success message. Next click Ok and navigate to the example application. "My Programes" --> "WearML"
 
 ## Task 2
 ### Create WearML File
