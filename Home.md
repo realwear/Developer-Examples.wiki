@@ -1,5 +1,4 @@
 # Contents 
-
   - ### Introduction
   - ### WearHF
     - #### Introduction 
@@ -17,10 +16,13 @@
             - ##### Broadcast Speech Commands
             - ##### Using Camera Application
             - ##### Using Barcode Application
-            - ##### TTS (Text to Speech)
-            - ##### Dictation
-            - ##### Mute Microphone
-
+            - ##### TTS (Text to Speech) (Coming Soon)
+            - ##### Dictation (Coming Soon)
+            - ##### Mute Microphone (Coming Soon)
+       - #### Javascript/HTML (Coming Soon)
+            - ##### Speech Enable your web page
+       - #### Unity (Coming Soon)
+            - ##### Speech Enable your unity application
 # Introduction
 
 # WearHF
