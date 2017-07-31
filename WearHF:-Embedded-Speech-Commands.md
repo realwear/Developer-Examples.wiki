@@ -5,7 +5,7 @@ This example will show you how to speech enable an application with WearML.
 ### Install Test Application
 In order to install this example you will need the RWExplorer application running on your computer. 
    <br>      1. Click the Clone or download button and the top of this page and then click download as '.zip'
-        ![alt text](/images/download.PNG)
+        ![alt text](https://github.com/realwear/WML-HTML-Example/raw/master/images/download.PNG)
 
 ## Task 2
 ### Create WearML File
@@ -67,4 +67,4 @@ In order to install this example you will need the RWExplorer application runnin
     </View>
 </WearML>
 ```
-In order to enable and change more features of WearHF by using WearML be see the [WearML API Guide](https://github.com/realwear/WearML-Example/wiki/WearML-API)
+In order to enable and change more features of WearHF by using WearML be see the [WearML API Guide](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
