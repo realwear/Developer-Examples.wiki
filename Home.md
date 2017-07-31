@@ -1,8 +1,10 @@
 # Contents 
 
-* Introduction
-* WearHF
-* WearML
+  - Introduction
+  - WearHF
+    - ## Contents 
+  - WearML
+    - Example
 
 # Introduction
 
