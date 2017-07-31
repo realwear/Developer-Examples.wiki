@@ -1,16 +1,16 @@
 # Contents 
-  - ### Introduction
+  - ### [Introduction](https://github.com/realwear/Developer-Examples/wiki/Introduction)
   - ### WearHF
-    - #### Introduction 
-    - #### API 
+    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
+    - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearHF:-API)
   - ### WearML
-    - #### Introduction 
-    - #### API 
+    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
+    - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
   - ### Examples
        - #### WearML
-            - ##### Speech Enable
+            - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
        - #### Java - Android Studio
-            - ##### Speech Enable your native application using WearHF
+            - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
             - ##### Open Document
             - ##### Open Movie
             - ##### Broadcast Speech Commands
@@ -23,19 +23,6 @@
             - ##### Speech Enable your web page
        - #### Unity (Coming Soon)
             - ##### Speech Enable your unity application
-# Introduction
-
-# WearHF
-WearHF is an insightful new approach to running Android applications. It is essentially a system service, buried into the heart of the Android operating system that sits in-between the Android OS and its applications.
-
-WearHF is designed to automatically examine all applications at runtime, extract information about user controls as they appear on the screen, and translate these into hands-free actions such as speech or head-gesture controls. All of this happens seamlessly, at lightning speed, and without the application developer having to know anything about speech recognition or gesture engines. All buttons, menus, checkboxes and other clickable user interface components that appear on a screen are automatically interrogated and their names extracted at runtime. These names are fed into the always-on speech recognizer.
-
-# WearML
-WearML is a high level mark up language use by WearHF in order to override speech commands and it customise the WearHF overlays. WearML gives the developer greater control over the user interface– additional captions or hints can be overlaid onto any application, with a great deal of artistic control, to indicate to the user which controls are speech enabled
-
-Using WearML on a specific application can turn it from a clumsy-to-use application to one that is designed to work efficiently and intuitively in hands-free mode. 
-WearML does not require any application source code to be modified and does not change the original application in anyway. It is simply a set of hints and directives allowing the WearHF system to operate effectively. 
-
 
 ## [WearML for a native application](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
 This example will guide you on how to create a WearML file in order to modify WearHF's overlay system. This guide will use RealWear's RWExplorer in order to create a WearML file.
