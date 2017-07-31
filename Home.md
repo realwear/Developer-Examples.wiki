@@ -1,3 +1,10 @@
+#Contents 
+⋅⋅* Introduction
+⋅⋅* WearHF
+⋅⋅* WearML
+
+# Introduction
+
 # WearHF
 WearHF is an insightful new approach to running Android applications. It is essentially a system service, buried into the heart of the Android operating system that sits in-between the Android OS and its applications.
 
