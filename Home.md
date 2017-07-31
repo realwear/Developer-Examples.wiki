@@ -1,10 +1,12 @@
 # Contents 
 
-  - Introduction
-  - WearHF
-    - ## Contents 
-  - WearML
-    - Example
+  - #### Introduction
+  - #### WearHF
+    - ##### Introduction 
+        - ##### Examples
+        - ##### API 
+  - #### WearML
+    - ##### Example
 
 # Introduction
 
