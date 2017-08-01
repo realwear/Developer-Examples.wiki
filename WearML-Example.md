@@ -8,7 +8,6 @@ In order to install this example you will need the RWExplorer application runnin
 * Install application dragging apk into RWExplorer 
 ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/image007.png)
 * From here you will be presented with a success message. Next click Ok and navigate to the example application. "My Programes" --> "WearML" 
-<br>
 ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/no_mod.PNG) 
 
 ## Task 2
