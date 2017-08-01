@@ -18,6 +18,7 @@
             - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
        - #### Java - Android Studio
             - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
+            - ##### Show Help
             - ##### Open Document
             - ##### Open Movie
             - ##### Broadcast Speech Commands
