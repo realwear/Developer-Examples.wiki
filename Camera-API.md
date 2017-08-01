@@ -4,10 +4,10 @@ In order to get an image back from RealWear's camera application you can use the
 Note: Intent system can only handle upto 1mb when passing data back in a bundle. If you wish to get a better image quality back its best to use the file mechanism below.
 
 ```java
-        private static final int CAMERA_REQUEST = 1889;
+  private static final int CAMERA_REQUEST = 1889;
 
-        Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
-        startActivityForResult(intent, CAMERA_REQUEST);
+  Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+  startActivityForResult(intent, CAMERA_REQUEST);
 
   public void onActivityResult(int requestCode, int resultCode, Intent data) {
         if (resultCode == Activity.RESULT_OK && data != null && requestCode == CAMERA_REQUEST) {
