@@ -3,11 +3,11 @@
   - ### WearHF
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
     - #### [Java API](https://github.com/realwear/Developer-Examples/wiki/WearHF:-API)
+    - #### JavaScript/HTML API (Coming Soon)
     - #### Unity API (Coming Soon)
   - ### WearML
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
-    - #### JavaScript/HTML API (Coming Soon)
   - ### Examples
        - #### WearML
             - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
