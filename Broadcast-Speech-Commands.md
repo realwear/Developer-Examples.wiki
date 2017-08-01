@@ -1,17 +1,19 @@
-Speech Recogniser Intent
+### Speech Recogniser Intent
 
-The WearHF system automatically handles the speech recognition on HMT-1. It does this by scanning the current screen display, and extracting user controls it deems necessary to speech enable. However, this automatic system can be overridden manually by an application who wants full control over the experience.
+By using the Speech Recogniser intent your application can manually override the default WearHF service and you can inject the commands you wish to speak.
 
-Applications take control of the speech recogniser by sending the Override Intent, along with a list of commands to listen for. The intent name is ‘com.realwear.wearhf.intent.action.OVERRIDE_COMMANDS’.
- 
-The speech commands to listen for are provided as a String of commands, each separated by a ‘|’ character. ‘com.realwear.wearhf.intent.extra.COMMANDS
+|  Intent | Description  |
+| --- |  --- |
+| com.realwear.wearhf.intent.action.OVERRIDE_COMMANDS |  Applications take control of the speech recogniser by sending the Override Intent, along with a list of commands to listen for |
 
-Additionally the name of the current package must be sent using the identifier ‘com.realwear.wearhf.intent.extra.SOURCE_PACKAGE’.
+|  Extra Name | Description  |
+| --- |  --- |
+| com.realwear.wearhf.intent.extra.COMMANDS |  The speech commands to listen for are provided as a String of commands, each separated by a ‘|’ character. |
+| com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  Name of the current package must be sent using the identifier  |
+| com.realwear.wearhf.intent.extra.GLOBAL_COMMANDS |  An optional Boolean (true or false) can be supplied to the intent. This specifies whether the speech recogniser should also listen for the global commands (‘show help, navigate back, navigate home’, etc…) The default value is ‘true’  |
+| com.realwear.wearhf.intent.extra.ACTION_BUTTON_HOME |  An optional Boolean (true or false) can be supplied to the intent. This specifies whether the ACTION button should be used as a way to exit the application and go to home screen. The default value is "true" |
 
-An optional Boolean (true or false) can be supplied to the intent. This specifies whether the speech recognizer should also listen for the global commands (‘show help, navigate back, navigate home’, etc…) The default value is ‘true’ ‘com.realwear.wearhf.intent.extra.GLOBAL_COMMANDS’
-
-An optional Boolean (true or false) can be supplied to the intent. This specifies whether the ACTION button should be used as a way to exit the application and go to home screen. The default value is ‘true’
-‘com.realwear.wearhf.intent.extra.ACTION_BUTTON_HOME’
+## Example
 ```java
 String ACTION_OVERRIDE = "com.realwear.wearhf.intent.action.OVERRIDE_COMMANDS";
 
