@@ -11,6 +11,7 @@
 
 ```java
         private static final int CAMERA_REQUEST_URI = 1888;
+
         photoFile = new File(Environment.getExternalStorageDirectory(), "snapshot.jpg");
         if (!photoFile.exists()) {
             try {
