@@ -8,6 +8,11 @@
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
     - #### JavaScript/HTML API (Coming Soon)
+  - ### RealWear Applications
+    - #### [Camera API]
+    - #### [Barcode API]
+    - #### [Document Viewer API]
+    - #### [Movie Viewer API]
   - ### Examples
        - #### WearML
             - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
