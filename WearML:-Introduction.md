@@ -1,5 +1,11 @@
 # WearML
-WearML is a high level mark up language use by WearHF in order to override speech commands and to customise the WearHF overlays. WearML gives the developer greater control over the user interface– additional captions or hints can be overlaid onto any application, with a great deal of artistic control, to indicate to the user which controls are speech enabled
+WearML is a markup language that can be used to assist the WearHF service in correctly or more efficiently hands-free enabling Android applications. It consists of a list directives that can be associated with a userinterface tree. 
+When building a standard Android application, the developer must build up a user interface screen by assembling UI components onto a canvas. This can be done using a drag-and-drop visual editor such as Android Studio, or programmatically in code. 
+Either way, the results are a hierarchical list of ViewGroups (containers) and Views (UI elements inside containers). 
+WearHF works by traversing these hierarchical lists at runtime and extracting features. For example, if WearHF detects a Button embedded into the UI tree, it will make a copy of the button text and send that to the speech recogniser to listen for. 
+But sometimes there are clickable buttons on the screen that have no text associated with them – typically image buttons. In cases such as these WearHF will automatically offer a speech command in the form ‘select item 1’, and overlay a purple number next to the control. Now the user must say ‘select item 1’ to activate the button. 
+For simple UI trees the system works very well – button texts, checkboxes and other ‘clickable’ items are analyzed and passed to the speech recognizer. For the most part the user can speak the name of the onscreen control, and in a few cases, might have to resort to a ‘select item 1’ notation. 
+However, the real clumsiness starts to happen for complex UI trees. Some UI trees may contain 30 or more clickable buttons, many just as graphic icons with no text associated with them. And for such screens the user is now presented with a mass of purple numbers to speak. 
 
 Using WearML on a specific application can turn it from a clumsy-to-use application to one that is designed to work efficiently and intuitively in hands-free mode. 
 WearML does not require any application source code to be modified and does not change the original application in anyway. It is simply a set of hints and directives allowing the WearHF system to operate effectively. 
