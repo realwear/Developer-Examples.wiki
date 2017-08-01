@@ -1,4 +1,4 @@
-# Contents 
+# Navigation
   - ### [Introduction](https://github.com/realwear/Developer-Examples/wiki/Introduction)
   - ### WearHF
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
