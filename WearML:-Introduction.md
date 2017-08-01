@@ -1,13 +1,13 @@
 # WearML
-WearML is a high level mark up language use by WearHF in order to override speech commands and it customise the WearHF overlays. WearML gives the developer greater control over the user interface– additional captions or hints can be overlaid onto any application, with a great deal of artistic control, to indicate to the user which controls are speech enabled
+WearML is a high level mark up language use by WearHF in order to override speech commands and to customise the WearHF overlays. WearML gives the developer greater control over the user interface– additional captions or hints can be overlaid onto any application, with a great deal of artistic control, to indicate to the user which controls are speech enabled
 
 Using WearML on a specific application can turn it from a clumsy-to-use application to one that is designed to work efficiently and intuitively in hands-free mode. 
 WearML does not require any application source code to be modified and does not change the original application in anyway. It is simply a set of hints and directives allowing the WearHF system to operate effectively. 
 
 WearML is made up of 4 core components: PackageName, UniqueIdentifier, Anchored nodes and Floating Nodes.
 
-## UI Nodes 
-A UI tree is represented by a hierarchical tree of UI Nodes, familiar to most Android developers. The tree captured by RWExplorer very closely mirrors a layout.xml file used to generate the Android application in the first place. 
+## Initial WearML File
+When the first WearML file is complied it is made from all the UI elements on the screen and is represented as a hierarchical tree of UI Nodes, familiar to most Android developers. The tree captured by RWExplorer very closely mirrors a layout.xml file used to generate the Android application in the first place. 
 Typically, there is a top-level View item, which encapsulates a number of child UI view components, which themselves can contain their own children. 
   
 Example – A UI tree is represented as a hierarchical list of UI elements 
@@ -45,7 +45,7 @@ This parameter allows different modification files to be applied per language, a
  
 ### UniqueIdentifier 
 Many applications in a simple package name can have multiple screens. The uniqueIdentifier is used to link a particular screen with this particular WearML file. 
-The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the contentDescription, id or text fields of the UI tree. 
+The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the conten_description, id or text fields of the UI tree. 
 
     ### Example
  ```xml
