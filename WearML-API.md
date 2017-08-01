@@ -32,7 +32,7 @@
 | id="y" | Required: At least one of these attributes must be specified to identify the component.  |
 | text="y"|  |
 | content_description="y"|  |
-| speech_command="text/content_description/no" | Optional: Defines the source for the speech command. text will take the text attribute from the component. content_description will use that attribute from the component. no will turn the voice command off on the component all together. xxxx You are also able to provide a custom voice command here, e.g. xxxx   | overlay_show_number="yes/no" | Optional: Turns the purple number overlays on or off. (default = yes)  |
+| speech_command="xxx" | Optional: Defines the source for the speech command. text will take the text attribute from the component. content_description will use that attribute from the component. no will turn the voice command off on the component all together. xxxx You are also able to provide a custom voice command here, e.g. xxxx   | overlay_show_number="yes/no" | Optional: Turns the purple number overlays on or off. (default = yes)  |
 | overlay_show_text="yes/no" | Optional: Turns a text label on or off. Text on the label will be taken from the speech_command that is set. (default = no)  |
 | overlay_persists="yes|no" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
 | overlay_orientation="left/right/top/bottom" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
