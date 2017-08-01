@@ -20,23 +20,23 @@ Note: Intent system can only handle upto 1mb when passing data back in a bundle.
 This mechanism will allow you to pass a URI location to the camera application and the camera application will save the image taken to this location. In the sample code below we start by creating the file needed, once the file has been created we send its URI location to the camera application. Once the image has been taken the application will be callback on the onActivityResult method. This will either comeback with a success or error message.
 
 ```java
-        private static final int CAMERA_REQUEST_URI = 1888;
+    private static final int CAMERA_REQUEST_URI = 1888;
 
-        photoFile = new File(Environment.getExternalStorageDirectory(), "snapshot.jpg");
-        if (!photoFile.exists()) {
-            try {
-                photoFile.getParentFile().mkdirs();
-                photoFile.createNewFile();
-            } catch (IOException | SecurityException e) {
-                Log.e(TAG, "takePhotoFile", e);
-                Toast.makeText(this, "Could not create file " + photoFile.getAbsolutePath(), Toast.LENGTH_LONG).show();
-                return;
-            }
+    photoFile = new File(Environment.getExternalStorageDirectory(), "snapshot.jpg");
+    if (!photoFile.exists()) {
+        try {
+            photoFile.getParentFile().mkdirs();
+            photoFile.createNewFile();
+         } catch (IOException | SecurityException e) {
+            Log.e(TAG, "takePhotoFile", e);
+            Toast.makeText(this, "Could not create file " + photoFile.getAbsolutePath(), Toast.LENGTH_LONG).show();
+            return;
         }
+      }
 
-        Uri fileUri = Uri.fromFile(photoFile);
+    Uri fileUri = Uri.fromFile(photoFile);
 
-        Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
-        intent.putExtra(MediaStore.EXTRA_OUTPUT, fileUri);
-        startActivityForResult(intent, CAMERA_REQUEST_URI);
+    Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+    intent.putExtra(MediaStore.EXTRA_OUTPUT, fileUri);
+    startActivityForResult(intent, CAMERA_REQUEST_URI);
 ```
