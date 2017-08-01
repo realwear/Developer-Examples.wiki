@@ -23,22 +23,30 @@ String EXTRA_GLOBAL = "com.realwear.wearhf.intent.extra.GLOBAL_COMMANDS";
 String EXTRA_BUTTON = "com.realwear.wearhf.intent.extra.ACTION_BUTTON_HOME";
 
 Intent intent = new Intent(ACTION_OVERRIDE);
-intent.putExtra(EXTRA_COMMANDS, “Start|Stop|Press Me”);
+intent.putExtra(EXTRA_COMMANDS, "Start|Stop|Press Me");
 intent.putExtra(EXTRA_SOURCE, getPackageName());
 sendBroadcast(intent);
 ```
 
-WearHF will now listen for the supplied commands. This will continue until 
-a)	The command is spoken. A SPEECH_EVENT message will be sent out and the speech recognizer will remain stopped until a new OVERRIDE command or RESTORE command is passed in.
-b)	The user presses the ACTION button, which will take the system to the Home Screen whereby normal speech operations will resume
-c)	The current application exits and a new application takes its place, whereby normal speech operations will resume.
+WearHF will now listen for the supplied commands. This will continue until:
+<br>  a)	The command is spoken. A SPEECH_EVENT message will be sent out and the speech recogniser will remain stopped until a new OVERRIDE command or RESTORE command is passed in.
+<br>  b)	The user presses the ACTION button, which will take the system to the Home Screen whereby normal speech operations will resume
+<br>  c)	The current application exits and a new application takes its place, whereby normal speech operations will resume.
 
- 
-Applications can listen for when the speech recogniser has detected a result. The broadcast listener for this is: ‘com.realwear.wearhf.intent.action.SPEECH_EVENT. 
-Multiple data fields are provided in this intent:
-com.realwear.wearhf.intent.extra.COMMAND : the command spoken and recognised
-com.realwear.wearhf.intent.extra.ORIGINAL_COMMAND : the command sent by the application – will usually be same as COMMAND, but may be stripped of extra spaces or unwated characters.
-com.realwear.wearhf.intent.extra.CONFIDENCE: The confidence level reported by the speech recogniser. The higher the confidence, the more closely the spoken words matched the returned phrase (ranges 4000-8000, where higher is better).
+## Broadcast Listener
+Applications can listen for when the speech recogniser has detected a result. The broadcast listener for this is
+
+|  Intent Filter | Description  |
+| --- |  --- |
+| com.realwear.wearhf.intent.action.SPEECH_EVENT | Name used for registering broadcast listener |
+
+|  Intent Extra | Intent Type| Description  |
+| --- |  --- |  --- |
+| com.realwear.wearhf.intent.extra.COMMAND | String Extra |The command spoken and recognised |
+| com.realwear.wearhf.intent.extra.ORIGINAL_COMMAND |  String Extra |  The command sent by the application – will usually be same as COMMAND, but may be stripped of extra spaces or unwanted characters |
+| com.realwear.wearhf.intent.extra.CONFIDENCE |  Int Extra | The confidence level reported by the speech recogniser. The higher the confidence, the more closely the spoken words matched the returned phrase (ranges 4000-8000, where higher is better). |
+
+## Example
 
 ```java
 String ACTION_SPEECH_EVENT = "com.realwear.wearhf.intent.action.SPEECH_EVENT";
@@ -56,8 +64,15 @@ private BroadcastReceiver speechBroadcastReceiver = new BroadcastReceiver() {
  }
 };
 ```
+## Restore Normal Services
 
 When an application has finished with the speech recognizer it should send a message to restore normal operations, using the "com.realwear.wearhf.intent.action.RESTORE_COMMANDS" intent.
+
+|  Intent | Description  |
+| --- |  --- |
+| com.realwear.wearhf.intent.action.RESTORE_COMMANDS |  Restore's normal operations |
+
+## Example
 
 ```java
 String ACTION_RESTORE = "com.realwear.wearhf.intent.action.RESTORE_COMMANDS";
