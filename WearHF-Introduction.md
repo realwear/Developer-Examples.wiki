@@ -2,3 +2,5 @@
 WearHF is an insightful new approach to running Android applications. It is essentially a system service, buried into the heart of the Android operating system that sits in-between the Android OS and its applications.
 
 WearHF is designed to automatically examine all applications at run-time, extract information about user controls as they appear on the screen, and translate these into hands-free actions such as speech or head-gesture controls. All of this happens seamlessly, at lightning speed, and without the application developer having to know anything about speech recognition or gesture engines. All buttons, menus, check-boxes and other clickable user interface components that appear on a screen are automatically interrogated and their names extracted at run-time. These names are fed into the always-on speech recogniser.
+
+In order to create a to get more out of your android application a developer can interact with the WearHF services using WearML or directly interacting with WearHF using native java code.
