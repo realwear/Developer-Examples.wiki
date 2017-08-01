@@ -1,3 +1,5 @@
+WearML 
+
 ## UI Nodes 
 A UI tree is represented by a hierarchical tree of UI Nodes, familiar to most Android developers. The tree captured by RWExplorer very closely mirrors a layout.xml file used to generate the Android application in the first place. 
 Typically, there is a top-level View item, which encapsulates a number of child UI view components, which themselves can contain their own children. 
@@ -49,3 +51,21 @@ The unique identifier is a string match for a piece of data on the UI tree of th
      <View id="button1" type="android.widget.button" /> 
 </WearML> 
  ```
+
+## Attributes
+
+### WearML Directives – Header Items 
+ 
+|  Attribute | Description |
+| --- | --- |
+| WearML | --- |
+| Document Element | Required |
+| Package | --- |
+| com.example.app | Required: Automatically generated when the screen is captured. It is the name of the package this WearML belongs to. |
+| Language | --- |
+| ex_EX | Optional:  Indicates the language this file is targeted at. If this is not specified, it will be the default for this screen. |
+| UniqueIdentifier | --- |
+| id="y" | Required: At least one of these attributes must be specified to identify a component (View) that is unique for that screen across the whole package.  |
+| text="y" | --- |
+| content_description="y" | --- |
+| type="y" | --- |
