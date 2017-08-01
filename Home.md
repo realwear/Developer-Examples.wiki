@@ -2,7 +2,7 @@
   - ### [Introduction](https://github.com/realwear/Developer-Examples/wiki/Introduction)
   - ### WearHF
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
-    - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearHF:-API)
+    - #### [Java API](https://github.com/realwear/Developer-Examples/wiki/WearHF:-API)
   - ### WearML
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
