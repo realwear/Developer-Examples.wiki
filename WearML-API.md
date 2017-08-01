@@ -25,7 +25,7 @@
 | content_description="y" |  |
 | type="y" |  |
 
-#### View
+#### View: Anchored Node
 |  Attribute | Description |
 | --- | --- |
 | root="true/false" | Optional: can only be applied to the top most View element. The root’s attributes are applied to all of its View decedents unless they have their own attributes defined. | 
@@ -42,8 +42,13 @@
 | overlay_anchor="yes/no" | Optional: Sets the anchor point horizontally and vertically, specified as a percentage. 0 means anchor to left,top  edge of element. 100 means anchor to right,bottom edge of element. 50 means anchor to middle of element.  |
 | overlay_show_dot="yes/no" | Optional: Shows the purple dot overlay on or off. (default = yes)  |
 | overlay_show_icon ="yes/no" | Optional: Turns the microphone overlay on or off. (default = no)  |
+| hf_scroll | "None" = switches off headtracker "Horizontal" = Headtracker only works horizontally "Vertical" = Headtracker only work vertically |
+| text_field | "Dictation keyboard will open in dictation mode "keyboard" = default keyboard "barcode" barcode reader will open | Optional: On text field elements this will indicate what keyboard should be opened.|
+| barcode | any, qr , code128, up, cean | Optional: Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcde. (default = any)|
+| global_commands  | Optional: Disables all global commands and hides show help, doesn’t matter which component it is applied to. |
+| broadcast_results  | Optional: Broadcast ASR results via separate intent com.realwear.wearhf.intent.action.SPEECH_EVENT, including confidence scores. (default = no)|
 
-#### Floating View
+#### View: Floating Node
 |  Attribute | Description |
 | --- | --- |
 | root="true/false" | Optional: can only be applied to the top most View element. The root’s attributes are applied to all of its View decedents unless they have their own attributes defined. | 
