@@ -9,7 +9,7 @@
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
     - #### JavaScript/HTML API (Coming Soon)
   - ### RealWear Applications
-    - #### [Camera API]
+    - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
     - #### [Barcode API]
     - #### [Document Viewer API]
     - #### [Movie Viewer API]
