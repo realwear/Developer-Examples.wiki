@@ -1,10 +1,13 @@
 # WearML
 WearML is a markup language that can be used to assist the WearHF service in correctly or more efficiently hands-free enabling Android applications. It consists of a list directives that can be associated with a userinterface tree. 
 When building a standard Android application, the developer must build up a user interface screen by assembling UI components onto a canvas. This can be done using a drag-and-drop visual editor such as Android Studio, or programmatically in code. 
+
 Either way, the results are a hierarchical list of ViewGroups (containers) and Views (UI elements inside containers). 
 WearHF works by traversing these hierarchical lists at runtime and extracting features. For example, if WearHF detects a Button embedded into the UI tree, it will make a copy of the button text and send that to the speech recogniser to listen for. 
+
 But sometimes there are clickable buttons on the screen that have no text associated with them – typically image buttons. In cases such as these WearHF will automatically offer a speech command in the form ‘select item 1’, and overlay a purple number next to the control. Now the user must say ‘select item 1’ to activate the button. 
 For simple UI trees the system works very well – button texts, checkboxes and other ‘clickable’ items are analyzed and passed to the speech recognizer. For the most part the user can speak the name of the onscreen control, and in a few cases, might have to resort to a ‘select item 1’ notation. 
+
 However, the real clumsiness starts to happen for complex UI trees. Some UI trees may contain 30 or more clickable buttons, many just as graphic icons with no text associated with them. And for such screens the user is now presented with a mass of purple numbers to speak. 
 
 Using WearML on a specific application can turn it from a clumsy-to-use application to one that is designed to work efficiently and intuitively in hands-free mode. 
@@ -47,11 +50,11 @@ The package name refers to the full package name of the application being modifi
 
 ### Language 
 The language code for the modifications included in the file.  
-This parameter allows different modification files to be applied per language, allowing WearML to be localized. If alternative languages are used but no other WearML language files are found, the first WearML will be used. 
+This parameter allows different modification files to be applied per language, allowing WearML to be localised. If alternative languages are used but no other WearML language files are found, the first WearML will be used. 
  
 ### UniqueIdentifier 
 Many applications in a simple package name can have multiple screens. The uniqueIdentifier is used to link a particular screen with this particular WearML file. 
-The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the conten_description, id or text fields of the UI tree. 
+The unique identifier is a string match for a piece of data on the UI tree of the screen to be modified. The unique identifier can be searched for in the content_description, id or text fields of the UI tree. 
 
     ### Example
  ```xml
