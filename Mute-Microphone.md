@@ -2,7 +2,7 @@
 
 The microphone on HMT-1 is under full time control of the built-in speech recogniser.
 However, this control can be overridden such that a third-party application can access the microphone itself. Third party applications can request the microphone control using an Intent messaging scheme. The basic flow is as follows:
-•	Application Requests Microphone
+<br> •	Application Requests Microphone
 1.	Application sends Intent to system to request microphone control
 2.	System turns off its speech recogniser and releases the microphone
 3.	System sends back an Intent message to Application when microphone is released
