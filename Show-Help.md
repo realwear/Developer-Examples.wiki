@@ -11,6 +11,8 @@ Applications can populate the Show Help list at runtime using a special Broadcas
 | com.realwear.wearhf.intent.extra.HELP_COMMANDS |  String Array |  The list of commands for the help window are provided as a String array, using the identifier |
 | -com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  Extra |  Additionally the name of the current package must be sent using the identifier  |
 
+## Source Code
+
 ```java
 String ACTION_HELP_TEXT = "com.realwear.wearhf.intent.action.UPDATE_HELP_COMMANDS";
 
