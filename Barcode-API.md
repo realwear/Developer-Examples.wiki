@@ -20,7 +20,6 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
             case RequestCode:
                 if (resultCode == RESULT_OK) {
                     String result = data.getStringExtra("code");
-                    ((TextView)findViewById(R.id.barcode)).setText(result);
                 }
                 break;
         }
