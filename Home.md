@@ -11,8 +11,8 @@
   - ### RealWear Applications
     - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
     - #### [Barcode API](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
-    - #### [Document Viewer API]
-    - #### [Movie Viewer API]
+    - #### [Document Viewer API](https://github.com/realwear/Developer-Examples/wiki/Document-Viewer-API)
+    - #### [Movie Viewer API](https://github.com/realwear/Developer-Examples/wiki/Movie-Player-API)
   - ### Examples
        - #### WearML
             - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
