@@ -7,7 +7,7 @@ Send speech commands to WearHF using an Intent and receive command spoken using 
 ### [Text to Speech]()
 Applications can use the built-in WearHF Text-to-Speech system to speak text aloud.
 
-### [Show Help]()
+### [Show Help](https://github.com/realwear/Developer-Examples/wiki/Show-Help)
 If voice commands are not visible on the screen but active you can see show help to register your commands
 
 ### [Mute Microphone]()
