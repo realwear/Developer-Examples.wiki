@@ -19,11 +19,11 @@
        - #### Java - Android Studio
             - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
             - ##### Show Help
-            - ##### Open Document
+            - ##### [Open Document](https://github.com/realwear/Developer-Examples/tree/master/ViewDocumentExample)
             - ##### Open Movie
             - ##### Broadcast Speech Commands
-            - ##### Using Camera Application
-            - ##### Using Barcode Application
+            - ##### [Using Camera Application](https://github.com/realwear/Developer-Examples/tree/master/Camera%20Example)
+            - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/tree/master/Barcode%20Example)
             - ##### TTS (Text to Speech) (Coming Soon)
             - ##### Dictation (Coming Soon)
             - ##### Mute Microphone (Coming Soon)
