@@ -73,9 +73,9 @@ private BroadcastReceiver speechBroadcastReceiver = new BroadcastReceiver() {
  public void onReceive(Context context, Intent intent) {
 
   if (intent.getAction().equals(ACTION_SPEECH_EVENT)) {
-                String command = intent.getStringExtra(EXTRA_COMMAND);
-                String origCommand = intent.getStringExtra(EXTRA_ORIG_COMMAND);
-                int confidence = intent.getIntExtra(EXTRA_CONFIDENCE, -1);
+         String command = intent.getStringExtra(EXTRA_COMMAND);
+         String origCommand = intent.getStringExtra(EXTRA_ORIG_COMMAND);
+         int confidence = intent.getIntExtra(EXTRA_CONFIDENCE, -1);
   }
  }
 };
