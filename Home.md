@@ -18,10 +18,10 @@
             - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
        - #### Java - Android Studio
             - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
-            - ##### Show Help
+            - ##### [Show Help](https://github.com/realwear/Developer-Examples/tree/master/ShowHelpExample)
             - ##### [Open Document](https://github.com/realwear/Developer-Examples/tree/master/ViewDocumentExample)
-            - ##### Open Movie
-            - ##### Broadcast Speech Commands
+            - ##### [Open Movie](https://github.com/realwear/Developer-Examples/tree/master/ViewVideoExample)
+            - ##### [Broadcast Speech Commands](https://github.com/realwear/Developer-Examples/tree/master/BroadcastSpeechExample)
             - ##### [Using Camera Application](https://github.com/realwear/Developer-Examples/tree/master/Camera%20Example)
             - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/tree/master/Barcode%20Example)
             - ##### TTS (Text to Speech) (Coming Soon)
