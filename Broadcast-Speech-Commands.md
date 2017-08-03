@@ -49,6 +49,20 @@ Applications can listen for when the speech recogniser has detected a result. Th
 ## Example
 
 ```java
+    @Override
+    protected void onResume() {
+        super.onResume();
+
+        registerReceiver(speechBroadcastReceiver, new IntentFilter(ACTION_SPEECH_EVENT));
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        
+        unregisterReceiver(speechBroadcastReceiver);
+}
+
 String ACTION_SPEECH_EVENT = "com.realwear.wearhf.intent.action.SPEECH_EVENT";
 String EXTRA_COMMAND = "com.realwear.wearhf.intent.extra.COMMAND";
 String EXTRA_ORIG_COMMAND = "com.realwear.wearhf.intent.extra.ORIGINAL_COMMAND";
