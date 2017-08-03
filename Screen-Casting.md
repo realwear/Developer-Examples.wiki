@@ -37,7 +37,7 @@ For first time use, the Casting software already built into HMT-1 will need to b
 
 Either say “My Controls” followed by “More Settings”, or go to “My Programs” and then select “Settings”.	
  
-![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-1.png
+![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-1.png)
 
 ### Step 2: Enable WIFI
 
@@ -45,20 +45,20 @@ Go to “WIFI” and the say “Off” to turn on the WIFI network system
 
 You don’t have to join a network, but just have to ensure WIFI is turned on	
 
-![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-2.png
+![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-2.png)
 
 
 ### Step 3: Go to Display menu 
 
 Say “Navigate Back” to get out of WIFI section and then say “Display” to go to display menu	
 
-![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-3.png
+![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-3.png)
 
 ### Step 4: Go to Cast menu 
 
 The Cast menu is located at the bottom of the Display menu screen. Say “Page Down” to see it, then say “Cast”	
 
-![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-4.png
+![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-4.png)
  
 ### Step 5: Enable Casting
 
@@ -66,7 +66,7 @@ This is hidden in the “:” menu, top right of screen. Say “Select Item 2”
 
 Then say ‘enable wireless display’ to turn on the wireless casting feature	
  
-![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-5.png
+![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-5.png)
 
 
 ### Step 6: Link up to the ScreenBeam device
@@ -77,7 +77,7 @@ To do this say ‘select item 3’ corresponding to the device you want to selec
 
 HMT-1 will try to connect. Once connected the HMT-1 display will indicate the connect status. Also all audio will now be directed to the TV. HMT-1 will no longer ‘chirp’ when you issue voice commands.
 	
- ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-6.png
+ ![alt text](https://github.com/realwear/Developer-Examples/raw/master/images/casting-6.png)
 
 
 ## Runtime Use
