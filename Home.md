@@ -24,8 +24,8 @@
             - ##### [Broadcast Speech Commands](https://github.com/realwear/Developer-Examples/tree/master/BroadcastSpeechExample)
             - ##### [Using Camera Application](https://github.com/realwear/Developer-Examples/tree/master/Camera%20Example)
             - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/tree/master/Barcode%20Example)
-            - ##### TTS (Text to Speech) (Coming Soon)
-            - ##### Dictation (Coming Soon)
+            - ##### [TTS (Text to Speech)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/TTS/app/src/main/java/com/samples/realwear/tts/MainActivity.java)
+            - ##### [Dictation (Coming Soon)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/Dictation/app/src/main/java/com/samples/realwear/dictation/MainActivity.java)
        - #### Javascript/HTML
             - ##### [Speech Enable your web page](https://github.com/realwear/WML-HTML-Example/wiki)
        - #### Unity
