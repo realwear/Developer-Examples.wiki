@@ -3,11 +3,11 @@
   - ### WearHF
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
     - #### [Java API](https://github.com/realwear/Developer-Examples/wiki/WearHF:-API)
-    - #### Unity API (Coming Soon)
+    - #### [Unity API](https://github.com/realwear/Unity-Plugin)
   - ### WearML
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
-    - #### JavaScript/HTML API (Coming Soon)
+    - #### [JavaScript/HTML API](https://github.com/realwear/WML-HTML-Example)
   - ### RealWear Applications
     - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
     - #### [Barcode API](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
@@ -26,8 +26,7 @@
             - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/tree/master/Barcode%20Example)
             - ##### TTS (Text to Speech) (Coming Soon)
             - ##### Dictation (Coming Soon)
-            - ##### Mute Microphone (Coming Soon)
-       - #### Javascript/HTML (Coming Soon)
-            - ##### Speech Enable your web page
-       - #### Unity (Coming Soon)
-            - ##### Speech Enable your unity application
+       - #### Javascript/HTML
+            - ##### [Speech Enable your web page](https://github.com/realwear/WML-HTML-Example/wiki)
+       - #### Unity
+            - ##### [Speech Enable your unity application](https://github.com/realwear/Unity-Plugin/wiki)
