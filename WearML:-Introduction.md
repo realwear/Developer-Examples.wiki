@@ -32,6 +32,10 @@ An anchored node is one that directly corresponds to an on-screen user interface
 ## Floating Nodes 
 A floating node is one that does not correspond to an item in the UI tree. A floating node represents a mouse click at a particular point on the screen. 
 
+'''Java
+<View xy="400,180" speech_command="Start the Camera" overlay_show_text="yes" overlay_persists="yes" /> 
+'''
+
 ## Binding WearML to Application
 Each WearML file must contain the following items in the first few lines: 
  ```xml
