@@ -7,7 +7,7 @@ An optional Boolean (true or false) can be supplied to the intent. This specifie
 
 ```java
 String ACTION_TTS = "com.realwear.wearhf.intent.action.TTS";
-String ACTION_TTS_FINISHED = "com.realwear.wearhf.intent.action.tts_finished";
+String ACTION_TTS_FINISHED = "com.realwear.wearhf.intent.action.TTS_FINISHED";
 
 String EXTRA_TEXT = "com.realwear.wearhf.intent.extra.text_to_speak";
 String EXTRA_ID = "com.realwear.wearhf.intent.extra.tts_id";
