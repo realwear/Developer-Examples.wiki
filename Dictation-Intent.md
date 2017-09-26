@@ -12,8 +12,6 @@ public void onStartDictation(View view) {
 }
 
 public void onActivityResult(int requestCode, int resultCode, Intent data) {
-   Log.d(TAG, "On Activtiy Result");
-
   if (resultCode == Activity.RESULT_OK && requestCode == 34) {
       String result = "[Error]";
            if (data != null) result = data.getStringExtra("result");
