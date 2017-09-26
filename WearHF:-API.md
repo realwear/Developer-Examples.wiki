@@ -7,7 +7,7 @@ Send speech commands to WearHF using an Intent and receive command spoken using 
 ### [Text to Speech](https://github.com/realwear/Developer-Examples/wiki/Text-to-Speech)
 Applications can use the built-in WearHF Text-to-Speech system to speak text aloud.
 
-### [Text to Speech](https://github.com/realwear/Developer-Examples/wiki/Dictation-Intent)
+### [Dictation (Speech to Text)](https://github.com/realwear/Developer-Examples/wiki/Dictation-Intent)
 Applications can use RealWear's dictation engine in order to do Speech to Text.
 
 ### [Show Help](https://github.com/realwear/Developer-Examples/wiki/Show-Help)
