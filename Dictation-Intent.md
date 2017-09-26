@@ -6,18 +6,13 @@ An application can make use of RealWear's speech to text engine by using an inte
 public final static String ACTION_DICTATION = "com.realwear.keyboard.intent.action.DICTATION";    
 
 public void onStartDictation(View view) {
-        // send an intent to start dictation
-        Intent intent = new Intent(ACTION_DICTATION);
-        startActivityForResult(intent, 34);
+  // send an intent to start dictation
+  Intent intent = new Intent(ACTION_DICTATION);
+  startActivityForResult(intent, 34);
 }
 
-    /////////////////////////////////////////////////////////////////////////////
-    //
-    // Listen for result from external Activity
-    //
-    /////////////////////////////////////////////////////////////////////////////
 public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        Log.d(TAG, "On Activtiy Result");
+   Log.d(TAG, "On Activtiy Result");
 
   if (resultCode == Activity.RESULT_OK && requestCode == 34) {
       String result = "[Error]";
