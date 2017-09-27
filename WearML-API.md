@@ -57,8 +57,8 @@
 | overlay_show_text="yes/no" | Optional: Turns a text label on or off. Text on the label will be taken from the speech_command that is set. (default = no)  |
 | overlay_persists="yes|no" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
 | overlay_orientation="left/right/top/bottom" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
-| overlay_background_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_text_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
+| overlay_background_color="hex color" | Optional: Changes the back color of the overlay  |
+| overlay_text_color="hex color" | Optional: Changes the background color for text |
 | overlay_border_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
 | overlay_show_dot="yes/no" | Optional: Shows the purple dot overlay on or off. (default = yes)  |
 | overlay_show_icon ="yes/no" | Optional: Turns the microphone overlay on or off. (default = no)  |
