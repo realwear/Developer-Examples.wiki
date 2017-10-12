@@ -13,7 +13,9 @@ Note: The intent system can only handle up to 1mb when passing data back in a bu
   startActivityForResult(intent, CAMERA_REQUEST);
 
   public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        if (resultCode == Activity.RESULT_OK && data != null && requestCode == CAMERA_REQUEST) {
+        if (resultCode == Activity.RESULT_OK && 
+                data != null &&
+                requestCode == CAMERA_REQUEST) {
             Bitmap photo = data.getExtras().getParcelable("data");
         }
   }
@@ -28,7 +30,8 @@ This mechanism will allow you to pass a URI location to the camera application a
 
   ...
 
-  File photoFile = new File(Environment.getExternalStorageDirectory(), "snapshot.jpg");
+  File photoFile =
+      new File(Environment.getExternalStorageDirectory(), "snapshot.jpg");
   Uri fileUri = Uri.fromFile(photoFile);
 
   Intent intent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
