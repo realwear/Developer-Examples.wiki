@@ -6,13 +6,13 @@ The HMT-1 barcode application can be used by third party applications. These app
   private static final int RequestCode = 2232;
 
   private static final String ACTION_BARCODE =
-      "com.wearnext.intent.action.barcodescann";
-  private static final String EXTRA_METHOD = "get_barcode";
+      "com.realwear.barcodereader.intent.action.SCAN_BARCODE";
+  private static final String EXTRA_RESULT =
+      "com.realwear.barcodereader.intent.extra.RESULT";
 
   ...
 
   Intent intent = new Intent(ACTION_BARCODE);
-  intent.putExtra(EXTRA_METHOD, "");
   startActivityForResult(intent, RequestCode);
 ```
 
@@ -20,12 +20,13 @@ The HMT-1 barcode application can be used by third party applications. These app
 
 ```java
   protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-    switch (requestCode) {
-      case RequestCode:
-        if (resultCode == RESULT_OK) {
-          String result = data.getStringExtra("code");
-        }
-        break;
+    if (resultCode == Activity.RESULT_OK && requestCode == RequestCode) {
+      String result = "[No Barcode]";
+      if (data != null) {
+        result = data.getStringExtra(EXTRA_RESULT);
       }
+
+      mBarcodeResultsView.setText(result);
+    }
   }
 ```
