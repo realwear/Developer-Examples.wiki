@@ -16,7 +16,7 @@ The HMT-1 barcode application can be used by third party applications. These app
   startActivityForResult(intent, RequestCode);
 ```
 
-## Activity Result
+## Listen for barcode scan result
 
 ```java
   protected void onActivityResult(int requestCode, int resultCode, Intent data) {
