@@ -1,23 +1,23 @@
 ## Document Viewer Intent
 
-The HMT-1 document viewer can be used by third party applications. These applications can launch the document viewer application directly, and pass in a PDF document or image to view. In order to launch a document the user can pass the location of the file they wish to open. This document must be saved locally on the device
+The HMT-1 document viewer can be used by third party applications. These applications can launch the document viewer application directly, and pass in a document or image to view. In order to launch a document the application passes the location of the file they wish to open. This document must be saved locally on the device
 
-Applications simply broadcast Intent.ACTION_VIEW with the file’s URI and Mime type.
-
+Applications broadcast Intent.ACTION_VIEW with the file’s URI and Mime type.
 
 ```java
-Intent intent = new Intent(Intent.ACTION_VIEW); 
-intent.addCategory(Intent.CATEGORY_DEFAULT); 
+  Intent intent = new Intent(Intent.ACTION_VIEW); 
+  intent.addCategory(Intent.CATEGORY_DEFAULT); 
 
-File file = new File(“/sdcard/myfile.pdf”)
-String mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(
-		     MimeTypeMap.getFileExtensionFromUrl(file.toURI().toString())); 
+  File file = new File(“/sdcard/myfile.pdf”)
+  String mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(
+      MimeTypeMap.getFileExtensionFromUrl(file.toURI().toString())); 
 
-if (mimeType != null) { 
-	intent.setDataAndType(Uri.fromFile(file), mimeType); 
-	intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-}
-startActivity(intent)
+  if (mimeType != null) { 
+    intent.setDataAndType(Uri.fromFile(file), mimeType); 
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+  }
+
+  startActivity(intent)
 ```
 
  
