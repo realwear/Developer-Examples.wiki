@@ -8,12 +8,13 @@ Applications broadcast Intent.ACTION_VIEW with the file’s URI and Mime type.
   Intent intent = new Intent(Intent.ACTION_VIEW); 
   intent.addCategory(Intent.CATEGORY_DEFAULT); 
 
-  File file = new File(“/sdcard/myfile.pdf”)
+  File document =
+      new File(Environment.getExternalStorageDirectory(), "document.pdf");
   String mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(
-      MimeTypeMap.getFileExtensionFromUrl(file.toURI().toString())); 
+      MimeTypeMap.getFileExtensionFromUrl(document.toURI().toString())); 
 
   if (mimeType != null) { 
-    intent.setDataAndType(Uri.fromFile(file), mimeType); 
+    intent.setDataAndType(Uri.fromFile(document), mimeType); 
     intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
   }
 
