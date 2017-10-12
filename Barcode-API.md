@@ -3,7 +3,7 @@ The HMT-1 barcode application can be used by third party applications. These app
 ## Launch barcode scanner
 
 ```java
-  private static final int RequestCode = 2232;
+  private static final int RequestCode = 1984;
 
   private static final String ACTION_BARCODE =
       "com.realwear.barcodereader.intent.action.SCAN_BARCODE";
