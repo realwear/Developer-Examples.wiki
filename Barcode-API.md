@@ -5,7 +5,8 @@ The HMT-1 barcode application can be used by third party applications. These app
 ```java
   private static final int RequestCode = 2232;
 
-  private static final String ACTION_BARCODE = "com.wearnext.intent.action.barcodescann";
+  private static final String ACTION_BARCODE =
+      "com.wearnext.intent.action.barcodescann";
   private static final String EXTRA_METHOD = "get_barcode";
 
   ...
