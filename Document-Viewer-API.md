@@ -5,15 +5,14 @@ The HMT-1 document viewer can be used by third party applications. These applica
 Applications broadcast Intent.ACTION_VIEW with the file’s URI and Mime type.
 
 ```java
-  Intent intent = new Intent(Intent.ACTION_VIEW); 
-  intent.addCategory(Intent.CATEGORY_DEFAULT); 
-
   File document =
       new File(Environment.getExternalStorageDirectory(), "document.pdf");
   String mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(
       MimeTypeMap.getFileExtensionFromUrl(document.toURI().toString())); 
 
-  if (mimeType != null) { 
+  if (mimeType != null) {
+    Intent intent = new Intent(Intent.ACTION_VIEW); 
+    intent.addCategory(Intent.CATEGORY_DEFAULT); 
     intent.setDataAndType(Uri.fromFile(document), mimeType); 
     intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
   }
