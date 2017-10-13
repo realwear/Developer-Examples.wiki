@@ -29,6 +29,14 @@ When an application wants to accept keyboard input from the user it passes in th
 When an application wants to accept dictation input from the user it sends an intent to launch dictation and receives the result in `onActivityResult`:
 
 ```java
+  // Request code identifying dictation events
+  private static final int DICTATION_REQUEST_CODE = 34;
+
+  // Dictation intent action
+  private final static String ACTION_DICTATION = "com.realwear.keyboard.intent.action.DICTATION";
+
+  ...
+
   public void launchDictation() {
       Intent intent = new Intent(ACTION_DICTATION);
       startActivityForResult(intent, DICTATION_REQUEST_CODE);
