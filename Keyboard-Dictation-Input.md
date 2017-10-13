@@ -33,9 +33,8 @@ When an application wants to accept dictation input from the user it sends an in
   private static final int DICTATION_REQUEST_CODE = 34;
 
   // Dictation intent action
-  private final static String ACTION_DICTATION = "com.realwear.keyboard.intent.action.DICTATION";
-
-  ...
+  private final static String ACTION_DICTATION =
+      "com.realwear.keyboard.intent.action.DICTATION";
 
   public void launchDictation() {
       Intent intent = new Intent(ACTION_DICTATION);
@@ -43,7 +42,8 @@ When an application wants to accept dictation input from the user it sends an in
   }
 
   public void onActivityResult(int requestCode, int resultCode, Intent data) {
-      if (resultCode == Activity.RESULT_OK && requestCode == DICTATION_REQUEST_CODE) {
+      if (resultCode == Activity.RESULT_OK &&
+              requestCode == DICTATION_REQUEST_CODE) {
           String result = "[Error]";
           if (data != null) {
               result = data.getStringExtra("result");
