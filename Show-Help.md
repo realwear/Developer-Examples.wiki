@@ -1,6 +1,29 @@
-## Show Help Intent
-Applications can populate the Show Help list at runtime using a special Broadcast Intent. 
+Applications should generally display their common commands on screen for the user to easily know what to say, but in some instances this may not be practical. In these instances it is still useful for the user to easily find what voice commands are available. 
 
+The global "Show Help" command was designed to handle these situations and always available to the user by default, unless an application has disabled it. By default the show help screen lists the global voice commands that are available but applications can also list their own commands.
+
+```java
+  private static final String ACTION_UPDATE_HELP =
+      "com.realwear.wearhf.intent.action.UPDATE_HELP_COMMANDS";
+
+  private static final String EXTRA_TEXT =
+      "com.realwear.wearhf.intent.extra.HELP_COMMANDS";
+  private static final String EXTRA_SOURCE =
+      "com.realwear.wearhf.intent.extra.SOURCE_PACKAGE";
+
+  private void updateShowHelp() {
+      final ArrayList<String> helpCommands = new ArrayList<>();
+      helpCommands.add("Command 1");
+      helpCommands.add("Command 2");
+
+      final Intent intent = new Intent(ACTION_UPDATE_HELP);
+      intent.putStringArrayListExtra(EXTRA_TEXT, helpCommands);
+      intent.putExtra(EXTRA_SOURCE, getPackageName());
+      sendBroadcast(intent);
+  }
+```
+
+## API
 
 |  Intent | Description  |
 | --- |  --- |
@@ -9,26 +32,4 @@ Applications can populate the Show Help list at runtime using a special Broadcas
 |  Intent Extra | Intent Type | Description  |
 | --- |  --- |  --- |
 | com.realwear.wearhf.intent.extra.HELP_COMMANDS |  String Array |  The list of commands for the help window are provided as a String array, using the identifier |
-| -com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  Extra |  Additionally the name of the current package must be sent using the identifier  |
-
-## Source Code
-
-```java
-String ACTION_HELP_TEXT = "com.realwear.wearhf.intent.action.UPDATE_HELP_COMMANDS";
-
-String EXTRA_TEXT = "com.realwear.wearhf.intent.extra.HELP_COMMANDS";
-String EXTRA_SOURCE = "com.realwear.wearhf.intent.extra.SOURCE_PACKAGE";
-
-
-final ArrayList<String> helpCommands = new ArrayList<>();
-helpCommands.add("Command One");
-helpCommands.add("Command Two");
-
-final Intent intent = new Intent(ACTION_HELP_TEXT);
-intent.putStringArrayListExtra(EXTRA_TEXT, helpCommands);
-intent.putExtra(EXTRA_SOURCE, getPackageName());
-sendBroadcast(intent);
-```
-
-Note: Passing these Help commands to Show Help is just for user’s reference. Any combination of text can be passed. The text passed is not used by the speech recogniser.
-
+| -com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  String |  Additionally the name of the current package must be sent using the identifier  |
