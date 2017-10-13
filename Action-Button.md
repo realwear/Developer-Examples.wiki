@@ -2,7 +2,7 @@ The default behavior of the action button is to navigate the user back to the sy
 
 The action button functions as a normal key press and so can be handled in the standard Android way for any other key press. The action button's key code is set to 500.
 
-```
+```java
   private static final int ActionBtnKeyCode = 500;
 
   @Override
