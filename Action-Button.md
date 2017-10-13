@@ -1,6 +1,6 @@
 The default behavior of the action button is to navigate the user back to the system's home screen. This behavior can be overwritten by an application if required. Since this changes the behavior that the user may expect it is not recommended to use this feature often. 
 
-The action button functions as a normal key press and so can be handled in the same way. The action button's key code is set to 500.
+The action button functions as a normal key press and so can be handled in the standard Android way for any other key press. The action button's key code is set to 500.
 
 ```
   private static final int ActionBtnKeyCode = 500;
