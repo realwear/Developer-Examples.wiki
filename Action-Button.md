@@ -20,7 +20,7 @@ The action button functions as a normal key press and so can be handled in the s
   public boolean onKeyUp(int keyCode, KeyEvent event) {
     switch (keyCode) {
       case ActionBtnKeyCode:
-        // Action key is down - return true to stop default behavior
+        // Action key has been released - return true to stop default behavior
         return true;
     }
 
