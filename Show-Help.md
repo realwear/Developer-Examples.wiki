@@ -31,5 +31,5 @@ The global "Show Help" command was designed to handle these situations and alway
 
 |  Intent Extra | Intent Type | Description  |
 | --- |  --- |  --- |
-| com.realwear.wearhf.intent.extra.HELP_COMMANDS |  String Array |  The list of commands for the help window are provided as a String array, using the identifier |
-| -com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  String |  Additionally the name of the current package must be sent using the identifier  |
+| com.realwear.wearhf.intent.extra.HELP_COMMANDS |  String Array |  The list of commands for the help window to show |
+| -com.realwear.wearhf.intent.extra.SOURCE_PACKAGE |  String |  The package name of the application |
