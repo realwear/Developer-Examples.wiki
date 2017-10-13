@@ -9,7 +9,7 @@ It is possible to record audio in mono or stereo at the following sample rates:
 
 The WearHF service handles microphone selection automatically and audio delivered to an application after the HMT-1 has preformed noise cancellation, so an application simply needs to record from the microphone.
 
-```
+```java
   int bufferSize = AudioRecord.getMinBufferSize(
       mSampleRate, monoOrStereo, AudioFormat.ENCODING_PCM_16BIT);
 
