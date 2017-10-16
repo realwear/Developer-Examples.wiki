@@ -3,16 +3,16 @@
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearHF-API)
   - ### WearML
-    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML:-Introduction)
+    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
+    - ##### [WearML Tutorial](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
   - ### RealWear Applications
     - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
     - #### [Barcode API](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
     - #### [Document Viewer API](https://github.com/realwear/Developer-Examples/wiki/Document-Viewer-API)
     - #### [Movie Viewer API](https://github.com/realwear/Developer-Examples/wiki/Movie-Player-API)
   - ### Examples
-       - #### WearML
-            - ##### [Speech Enable](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
+       
        - #### Java - Android Studio
             - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
             - ##### [Show Help](https://raw.githubusercontent.com/realwear/Developer-Examples/master/ShowHelpExample/app/src/main/java/sample/realwear/com/showhelpexample/MainActivity.java)
