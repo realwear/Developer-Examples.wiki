@@ -22,7 +22,7 @@ Directives will effect all child elements, so setting `hf_no_number` for the roo
 | hf_yes_number | Turn on numeric indexing and text overlays. |
 | hf_show_text | Specifies that text overlays should be displayed. |
 | hf_persists | Specifies that numeric indexing overlay or text overlay should always be displayed. |
-| hf_orientation:[option](#hf_orientation_Options) | Specifies the orientation of the text overlay relative to the numeric index overlay. [See options](#hf_orientation_Options). |
+| hf_orientation:[option](#hf_orientation-options) | Specifies the orientation of the text overlay relative to the numeric index overlay. [See options](#hf_orientation-options). |
 | hf_show_dot | Specifies that an overlay dot should be displayed to indicate a voice command. |
 | hf_show_icon | Specifies that an microphone overlay icon should be displayed next to the text overlay to indicate a voice command. |
 | hf_background_color | Specifies background color of the overlay. |
@@ -32,7 +32,7 @@ Directives will effect all child elements, so setting `hf_no_number` for the roo
 | hf_hide_help | Hides the "Show Help" icon. |
 | hf_text_normal | Characterises a text-field to tell WearHF present a virtual keyboard allowing the user to enter some text by selecting characters. This is the default behaviour for text fields. |
 | hf_text_dictation | Characterises a text-field to tell WearHF present a dictation keyboard allowing the user to enter some text by freely speaking text in sentences. |
-| hf_text_barcode:[option](#hf_text_barcode_Options) | Characterises a text-field to tell WearHF present a barcode scanner allowing the user to enter some text scanning a barcode. [See options](#hf_text_barcode_Options). |
+| hf_text_barcode:[option](#hf_text_barcode-options) | Characterises a text-field to tell WearHF present a barcode scanner allowing the user to enter some text scanning a barcode. [See options](#hf_text_barcode-options). |
 | hf_scroll_none | Turn off head-tracked scrolling for the view. |
 | hf_scroll_horizontal | Specifies that horizontal head-tracked scrolling should be turned on the the view, and the scrolling activity should be directed at the current UI element. |
 | hf_scroll_vertical  | Specifies that vertical head-tracked scrolling should be turned on the this view, and the scrolling activity should be directed at the current UI element. This is the default scroll setting if a scrollable element is discovered in the UI tree. |
