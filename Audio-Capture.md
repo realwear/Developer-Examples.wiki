@@ -22,3 +22,5 @@ The WearHF service handles microphone selection automatically and audio delivere
 
   mAudioRecorder.startRecording();  
 ```
+
+### [View Full Source Code](https://github.com/realwear/Developer-Examples/blob/master/Developer-Examples/hmt1developerexamples/src/main/java/com/realwear/hmt1developerexamples/AudioCaptureActivity.java)
