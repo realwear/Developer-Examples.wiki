@@ -23,8 +23,4 @@
             - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/blob/master/Barcode%20Example/app/src/main/java/samples/realwear/com/barcodeexample/MainActivity.java)
             - ##### [TTS (Text to Speech)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/TTS/app/src/main/java/com/samples/realwear/tts/MainActivity.java)
             - ##### [Dictation (Coming Soon)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/Dictation/app/src/main/java/com/samples/realwear/dictation/MainActivity.java)
-       - #### Javascript/HTML
-            - ##### [Speech Enable your web page](https://github.com/realwear/WML-HTML-Example/wiki)
-       - #### Unity
-            - ##### [Speech Enable your unity application](https://github.com/realwear/Unity-Plugin/wiki)
   - ### [Screen Casting](https://github.com/realwear/Developer-Examples/wiki/Screen-Casting)
