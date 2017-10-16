@@ -54,3 +54,5 @@ When an application wants to accept dictation input from the user it sends an in
       }
   }
 ```
+
+### [View Full Source Code](https://github.com/realwear/Developer-Examples/blob/master/Developer-Examples/hmt1developerexamples/src/main/java/com/realwear/hmt1developerexamples/DictationActivity.java)
