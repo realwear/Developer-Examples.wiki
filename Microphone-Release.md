@@ -38,3 +38,5 @@ This feature should be used with caution as it will disable behavior that the us
       releaseMicrophone();
   }
 ```
+
+### [View Full Source Code](https://github.com/realwear/Developer-Examples/blob/master/Developer-Examples/hmt1developerexamples/src/main/java/com/realwear/hmt1developerexamples/MicrophoneReleaseActivity.java)
