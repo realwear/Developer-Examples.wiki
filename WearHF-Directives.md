@@ -15,7 +15,7 @@ Directives will effect all child elements, so setting `hf_no_number` for the roo
 | --- | --- |
 | hf_override | Any text found in content description that is not a WearHF directive will be used for the speech command for the element. |
 | hf_commands:commands | Specifies a number of voice commands, separated by commas. |
-| hf_wearml_override | Specifies a WearML script to use for view. Format is `hf_wearml_override | file.xml`. |
+| hf_wearml_override | Specifies a WearML script to use for view. Format is `hf_wearml_override \| file.xml`. |
 | hf_no_overlay | Disabled the overlay. |
 | hf_overlay_number | Specifies that a persistent numeric index should be displayed in the center of the element. |
 | hf_no_number | Turn off numeric indexing and text overlays (i.e. Select item X...).  |
