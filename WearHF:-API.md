@@ -1,17 +1,12 @@
-### [WearHF Directives](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Directives)
-Speech Enable you application using WearHF directives in your layout file
+# WearHF Directives
 
-### [Broadcast Speech Commands](https://github.com/realwear/Developer-Examples/wiki/Broadcast-Speech-Commands)
-Send speech commands to WearHF using an Intent and receive command spoken using a broadcast receiver
+When developing your application for a HMT-1 you can restrict most of the changes to your layout files using WearHF directives, which tells WearHF how to understand your user interface. This has the benefit that your changes wont change how your application operates on other Android devices, so you don't need to maintain separate versions of your application. 
 
-### [Text to Speech](https://github.com/realwear/Developer-Examples/wiki/Text-to-Speech)
-Applications can use the built-in WearHF Text-to-Speech system to speak text aloud.
+Check out the [WearHF Directives API](https://github.com/realwear/Developer-Examples/wiki/WearHF-Directives) to find out more.
 
-### [Dictation (Speech to Text)](https://github.com/realwear/Developer-Examples/wiki/Dictation-Intent)
-Applications can use RealWear's dictation engine in order to do Speech to Text.
+# Java API
 
-### [Show Help](https://github.com/realwear/Developer-Examples/wiki/Show-Help)
-If voice commands are not visible on the screen but active you can see show help to register your commands
+It is also possible to interact with WearHF using Java. This provides even more functionality than WearHF Directives are able to but means you will have to manage code when running on devices other than the HMT-1.
 
-### [Mute Microphone](https://github.com/realwear/Developer-Examples/wiki/Mute-Microphone)
-At any point in your application you can choose to switch off the speech recogniser.
+We have created a number of [Developer Examples](https://github.com/realwear/Developer-Examples) showing all the available options that are available.
+
