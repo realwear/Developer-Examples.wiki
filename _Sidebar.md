@@ -8,19 +8,14 @@
     - ##### [WearML Tutorial](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
   - ### RealWear Applications
     - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
-    - #### [Barcode API](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
+    - #### [Barcode/QR Code Scanner](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
     - #### [Document Viewer API](https://github.com/realwear/Developer-Examples/wiki/Document-Viewer-API)
     - #### [Movie Viewer API](https://github.com/realwear/Developer-Examples/wiki/Movie-Player-API)
   - ### Examples
-       
-       - #### Java - Android Studio
-            - ##### [Speech Enable your native application using WearHF](https://github.com/realwear/Developer-Examples/wiki/WearHF:-Embedded-Speech-Commands)
-            - ##### [Show Help](https://raw.githubusercontent.com/realwear/Developer-Examples/master/ShowHelpExample/app/src/main/java/sample/realwear/com/showhelpexample/MainActivity.java)
-            - ##### [Open Document](https://raw.githubusercontent.com/realwear/Developer-Examples/master/ViewDocumentExample/app/src/main/java/com/samples/realwear/viewdocumentexample/MainActivity.java)
-            - ##### [Open Movie](https://raw.githubusercontent.com/realwear/Developer-Examples/master/ViewVideoExample/app/src/main/java/sample/realwear/com/viewvideoexample/MainActivity.java)
-            - ##### [Broadcast Speech Commands](https://raw.githubusercontent.com/realwear/Developer-Examples/master/BroadcastSpeechExample/app/src/main/java/sample/realwear/com/broadcastspeechexample/MainActivity.java)
-            - ##### [Using Camera Application](https://github.com/realwear/Developer-Examples/blob/master/Camera%20Example/app/src/main/java/com/samples/realwear/camera/MainActivity.java)
-            - ##### [Using Barcode Application](https://github.com/realwear/Developer-Examples/blob/master/Barcode%20Example/app/src/main/java/samples/realwear/com/barcodeexample/MainActivity.java)
-            - ##### [TTS (Text to Speech)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/TTS/app/src/main/java/com/samples/realwear/tts/MainActivity.java)
-            - ##### [Dictation (Coming Soon)](https://raw.githubusercontent.com/realwear/Developer-Examples/master/Dictation/app/src/main/java/com/samples/realwear/dictation/MainActivity.java)
+    - #### [Action Button](https://github.com/realwear/Developer-Examples/wiki/Action-Button)
+    - #### [Audio Capture](https://github.com/realwear/Developer-Examples/wiki/Audio-Capture)
+    - #### [Keyboard/Dictation](https://github.com/realwear/Developer-Examples/wiki/Keyboard-Dictation-Input)
+    - #### [Microphone Release](https://github.com/realwear/Developer-Examples/wiki/Microphone-Release)
+    - #### [Show Help](https://github.com/realwear/Developer-Examples/wiki/Show-Help)
+    - #### [Speech Recognizer](https://github.com/realwear/Developer-Examples/wiki/Speech-Recognizer)
   - ### [Screen Casting](https://github.com/realwear/Developer-Examples/wiki/Screen-Casting)
