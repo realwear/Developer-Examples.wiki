@@ -38,3 +38,5 @@ This mechanism will allow you to pass a URI location to the camera application a
   intent.putExtra(MediaStore.EXTRA_OUTPUT, fileUri);
   startActivityForResult(intent, CAMERA_REQUEST_URI);
 ```
+
+### [View Full Source Code](https://github.com/realwear/Developer-Examples/blob/master/Developer-Examples/hmt1developerexamples/src/main/java/com/realwear/hmt1developerexamples/CameraActivity.java)
