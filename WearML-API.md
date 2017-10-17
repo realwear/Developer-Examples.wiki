@@ -71,6 +71,7 @@ If speech_command is left blank the voice command will be disabled for the compo
 | --- | --- |
 | text | Use the string in the `text` attribute for the speech command. |
 | content_description | Use the string in the `content_description` attribute for the speech command. |
+| no | Disable speech command for the element. |
 
 Any other value will set the voice command to the entered value.
 
