@@ -45,7 +45,7 @@ At least one of these attributes must be specified to identify the component (Vi
 
 | Attribute | Data Type | Description |
 | --- | --- | -- |
-| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its View children unless they have their own attributes defined. | 
+| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its children unless they have their own attributes defined. | 
 | speech_command | String | (Optional) Defines the source to use for the speech command for the component. See [available options](#speech_command-options). |
 | overlay_show_number | String (yes/no) | (Optional) Turns the numeric indexing overlays on or off. (default: yes) |
 | overlay_show_text | String (yes/no) | (Optional) Turns the text overlay on or off. (default: no) |
