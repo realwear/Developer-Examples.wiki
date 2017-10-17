@@ -1,11 +1,11 @@
 # Contents 
-  - ### WearHF
-    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
-    - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearHF-API)
   - ### WearML
     - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearML-Introduction)
     - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearML-API)
     - ##### [WearML Tutorial](https://github.com/realwear/Developer-Examples/wiki/WearML-Example)
+  - ### WearHF
+    - #### [Introduction](https://github.com/realwear/Developer-Examples/wiki/WearHF-Introduction)
+    - #### [API](https://github.com/realwear/Developer-Examples/wiki/WearHF-API)
   - ### RealWear Applications
     - #### [Camera API](https://github.com/realwear/Developer-Examples/wiki/Camera-API)
     - #### [Barcode/QR Code Scanner](https://github.com/realwear/Developer-Examples/wiki/Barcode-API)
