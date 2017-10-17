@@ -1,6 +1,6 @@
 # WearML Directives
 
-When writing a WearML script to modify a compiled application there are many options avialable. All the available configurable options can be edited to provide a completely customized experiance to an application's users.
+When writing a WearML script to modify a compiled application there are many options available. All the available configurable options can be edited to provide a completely customized experience to an application's users.
 
 # Elements
 
@@ -24,10 +24,10 @@ At least one of these attributes must be specified to identify a component (View
 
 | Attribute | Data Type | Description |
 | --- | --- | -- |
-| id | String | A unique ID attribute for an on screen compontent that is not used on any other screen. |
-| text | String | A unique text attribute for an on screen compontent that is not used on any other screen. |
-| content_description | String | A unique content_description attribute for an on screen compontent that is not used on any other screen. |
-| type | String | A unique type attribute for an on screen compontent that is not used on any other screen. |
+| id | String | A unique ID attribute for an on screen component that is not used on any other screen. |
+| text | String | A unique text attribute for an on screen component that is not used on any other screen. |
+| content_description | String | A unique content_description attribute for an on screen component that is not used on any other screen. |
+| type | String | A unique type attribute for an on screen component that is not used on any other screen. |
 
 # View Elements Attributes
 
@@ -39,13 +39,13 @@ At least one of these attributes must be specified to identify the component (Vi
 
 | Attribute | Data Type | Description |
 | --- | --- | -- |
-| id | String | A unique ID attribute to identify the compontent that is not used on any other component. |
-| text | String | A text attribute to identify the compontent that is not used on any other component |
-| content_description | String | A unique content_description attribute to identify the compontent that is not used on any other component |
+| id | String | A unique ID attribute to identify the component that is not used on any other component. |
+| text | String | A text attribute to identify the component that is not used on any other component |
+| content_description | String | A unique content_description attribute to identify the component that is not used on any other component |
 
 | Attribute | Data Type | Description |
 | --- | --- | -- |
-| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its View decedents unless they have their own attributes defined. | 
+| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its View children unless they have their own attributes defined. | 
 | speech_command | String | (Optional) Defines the source to use for the speech command for the component. See [available options](#speech_command-options). |
 | overlay_show_number | String (yes/no) | (Optional) Turns the numeric indexing overlays on or off. (default: yes) |
 | overlay_show_text | String (yes/no) | (Optional) Turns the text overlay on or off. (default: no) |
@@ -120,4 +120,4 @@ A floating node is one that does not correspond to an item in the UI tree. A flo
 
 | Attribute | Data Type | Description |
 | --- | --- | --- |
-| xy | Point | (Required) The screen cordinates that the overlay will be displayed. |
+| xy | Point | (Required) The screen co-ordinates that the overlay will be displayed. |
