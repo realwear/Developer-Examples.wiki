@@ -1,69 +1,122 @@
-## Attributes
+# WearML Directives
 
-### WearML Directives – Header Items 
- 
-#### WearML
-|  Attribute | Description |
-| --- | --- |
-| Document Element | Required |
+When writing a WearML script to modify a compiled application there are many options available. All the available configurable options can be edited to provide a completely customized experience to an application's users.
 
-#### Package
-|  Attribute | Description |
-| --- | --- |
-| com.example.app | Required: Automatically generated when the screen is captured. It is the name of the package this WearML belongs to. |
+# Elements
 
-#### Language
-|  Attribute | Description |
-| --- | --- |
-| ex_EX | Optional:  Indicates the language this file is targeted at. If this is not specified, it will be the default for this screen. |
+## Package Element
 
-#### UniqueIdentifier
-|  Attribute | Description |
-| --- | --- |
-| id="y" | Required: At least one of these attributes must be specified to identify a component (View) that is unique for that screen across the whole package.  |
-| text="y" |  |
-| content_description="y" |  |
-| type="y" |  |
+### Value: 
 
-#### View: Anchored Node
-|  Attribute | Description |
-| --- | --- |
-| root="true/false" | Optional: can only be applied to the top most View element. The root’s attributes are applied to all of its View decedents unless they have their own attributes defined. | 
-| id="y" | Required: At least one of these attributes must be specified to identify the component.  |
-| text="y"|  |
-| content_description="y"|  |
-| speech_command="xxx" | Optional: Defines the source for the speech command. text will take the text attribute from the component. content_description will use that attribute from the component. no will turn the voice command off on the component all together. xxxx You are also able to provide a custom voice command here, e.g. xxxx   | overlay_show_number="yes/no" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_show_text="yes/no" | Optional: Turns a text label on or off. Text on the label will be taken from the speech_command that is set. (default = no)  |
-| overlay_persists="yes|no" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
-| overlay_orientation="left/right/top/bottom" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
-| overlay_background_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_text_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_border_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_anchor="yes/no" | Optional: Sets the anchor point horizontally and vertically, specified as a percentage. 0 means anchor to left,top  edge of element. 100 means anchor to right,bottom edge of element. 50 means anchor to middle of element.  |
-| overlay_show_dot="yes/no" | Optional: Shows the purple dot overlay on or off. (default = yes)  |
-| overlay_show_icon ="yes/no" | Optional: Turns the microphone overlay on or off. (default = no)  |
-| hf_scroll | "None" = switches off headtracker "Horizontal" = Headtracker only works horizontally "Vertical" = Headtracker only work vertically |
-| text_field | "Dictation keyboard will open in dictation mode "keyboard" = default keyboard "barcode" barcode reader will open | Optional: On text field elements this will indicate what keyboard should be opened.|
-| barcode | any, qr , code128, up, cean | Optional: Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcde. (default = any)|
-| global_commands  | Optional: Disables all global commands and hides show help, doesn’t matter which component it is applied to. |
-| broadcast_results  | Optional: Broadcast ASR results via separate intent com.realwear.wearhf.intent.action.SPEECH_EVENT, including confidence scores. (default = no)|
+(Required) Used to identify the package that the WearML script belongs to.
 
-#### View: Floating Node
-|  Attribute | Description |
+## Language Element
+
+### Value:
+
+(Optional) Indicates the language this file is targeted at. If this is not specified, it will be the default for this screen.
+
+## UniqueIdentifier Element
+
+### Attributes:
+
+At least one of these attributes must be specified to identify a component (View) that is unique for that screen across the whole package.
+
+|  Attribute | Data Type | Description |
+| --- | --- | -- |
+| id | String | A unique ID attribute for an on screen component that is not used on any other screen. |
+| text | String | A unique text attribute for an on screen component that is not used on any other screen.  |
+| content_description | String | A unique content_description attribute for an on screen component that is not used on any other screen.  |
+| type | String | A unique type attribute for an on screen component that is not used on any other screen.  |
+
+# View Elements Attributes
+
+The following options can be used on any component that exists inside an activity. Changes will take effect on anchored and floating nodes.
+
+## Attributes:
+
+At least one of these attributes must be specified to identify the component (View).
+
+|  Attribute | Data Type | Description |
+| --- | --- | -- |
+| id | String | A unique ID attribute to identify the component that is not used on any other component. |
+| text | String | A text attribute to identify the component that is not used on any other component  |
+| content_description | String | A unique content_description attribute to identify the component that is not used on any other component  |
+
+|  Attribute | Data Type | Description |
+| --- | --- | -- |
+| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its children unless they have their own attributes defined. | 
+| speech_command | String | (Optional) Defines the source to use for the speech command for the component. See [available options](#speech_command-options). |
+| overlay_show_number | String (yes/no) | (Optional) Turns the numeric indexing overlays on or off. (default: yes)  |
+| overlay_show_text | String (yes/no) | (Optional) Turns the text overlay on or off. (default: no) |
+| overlay_persists | String (yes/no) | (Optional) Sets if the numeric index and/or text overlay will always be shown. (default = no) |
+| overlay_orientation | String | (Optional) Specifies the orientation of the text overlay relative to the numeric index overlay. See [available options](#overlay_orientation-options). |
+| overlay_background_color | String | (Optional) Specifies background color (Hex) of the overlay. |
+| overlay_text_color | String | (Optional) Specifies text color (Hex) for the overlay. |
+| overlay_border_color |String | (Optional) Specifies border color (Hex) for the overlay.  |
+| overlay_anchor | Point (x,y) | (Optional) Sets the anchor point horizontally and vertically.  Each value is specified as a percentage. 0 anchors to top/left edge of the element and 100 anchors to bottom/right edge of the element. |
+| overlay_show_dot | String (yes/no)  | (Optional) Specifies that an overlay dot should be displayed to indicate a voice command. (default: no)  |
+| overlay_show_icon | String (yes/no)  | (Optional) Specifies that an microphone overlay icon should be displayed next to the text overlay to indicate a voice command.. (default: no)  |
+| hf_scroll | String | (Optional) Specifies that head-tracked scrolling should be turned on the the view, and the scrolling activity should be directed at the UI element. See [available options](#hf_scroll-options). |
+| text_field | String | (Optional) Characterises a text-field to tell WearHF what form of data entry should be used. See [available options](#text_field-options).
+| barcode | String | (Optional) Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcode. (default: any)  See [available options](#barcode-options). |
+| global_commands | boolean | (Optional) Sets whether global commands should be enabled ('show help, navigate back, navigate home', etc…). |
+| broadcast_results | boolean | (Optional) Tells WearHF to broadcast ASR results via a SPEECH_EVENT. See [Speech Recognizer Example](https://github.com/realwear/Developer-Examples/wiki/Speech-Recognizer#reacting-to-voice-command-triggers) for more details. |
+
+#### speech_command Options
+
+If speech_command is left blank the voice command will be disabled for the component.
+
+| Option | Description |
 | --- | --- |
-| xy="x,y" | Required: At least one of these attributes must be specified to identify the component.  |
-| text="y"| Text and speech command to use for this node  |
-| overlay_show_number="yes/no" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_show_text="yes/no" | Optional: Turns a text label on or off. Text on the label will be taken from the speech_command that is set. (default = no)  |
-| overlay_persists="yes|no" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
-| overlay_orientation="left/right/top/bottom" | Optional: Number and/or overlay won’t fade away. (default = no, fades away)  |
-| overlay_background_color="hex color" | Optional: Changes the back color of the overlay  |
-| overlay_text_color="hex color" | Optional: Changes the background color for text |
-| overlay_border_color="hex color" | Optional: Turns the purple number overlays on or off. (default = yes)  |
-| overlay_show_dot="yes/no" | Optional: Shows the purple dot overlay on or off. (default = yes)  |
-| overlay_show_icon ="yes/no" | Optional: Turns the microphone overlay on or off. (default = no)  |
-| hf_scroll | "None" = switches off headtracker "Horizontal" = Headtracker only works horizontally "Vertical" = Headtracker only work vertically |
-| text_field | "Dictation keyboard will open in dictation mode "keyboard" = default keyboard "barcode" barcode reader will open | Optional: On text field elements this will indicate what keyboard should be opened.|
-| barcode | any, qr , code128, up, cean | Optional: Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcde. (default = any)|
-| global_commands  | Optional: Disables all global commands and hides show help, doesn’t matter which component it is applied to. |
-| broadcast_results  | Optional: Broadcast ASR results via separate intent com.realwear.wearhf.intent.action.SPEECH_EVENT, including confidence scores. (default = no)|
+| text | Use the string in the `text` attribute for the speech command. |
+| content_description | Use the string in the `content_description` attribute for the speech command. |
+
+Any other value will set the voice command to the entered value.
+
+#### overlay_orientation Options
+
+| Option | Description |
+| --- | --- |
+| top | Display text overlay on top of the numeric index overlay. |
+| right | Display text overlay to the right of the numeric index overlay. |
+| bottom | Display text overlay underneath the numeric index overlay. |
+| left | Display text overlay to the left of the numeric index overlay. |
+
+#### hf_scroll Options
+
+| Option | Description |
+| --- | --- |
+| none | Disables headtracking. |
+| horizontal | Headtracker only works horizontally. |
+| vertical | Headtracker only work vertically. |
+
+#### text_field Options
+
+"Dictation keyboard will open in dictation mode "keyboard" = default keyboard "barcode" barcode reader will open | Optional: On text field elements this will indicate what keyboard should be opened.|
+
+| Option | Description |
+| --- | --- |
+| keyboard | Opens a virtual keyboard allowing the user to enter some text by selecting characters. |
+| dictation | Opens a dictation keyboard allowing the user to enter some text by freely speaking text in sentences. |
+| barcode | Opens a barcode scanner allowing the user to enter some text by scanning a barcode. |
+
+#### barcode Options
+
+| Option | Description |
+| --- | --- |
+| any | Allow the barcode scanner to scan any supported barcode types. |
+| qr | Limit the barcode scanner to only scan QR type barcodes.  |
+| code128 | Limit the barcode scanner to only scan Code 128 symbology barcodes. |
+| upc | Limit the barcode scanner to only scan Universal Product Code symbology barcodes. |
+| ean | Limit the barcode scanner to only scan EAN symbology barcodes. |
+
+## Floating Node Elements
+
+The following settings will only effect floating nodes.
+
+A floating node is one that does not correspond to an item in the UI tree. A floating node represents a mouse click at a particular point on the screen.
+
+|  Attribute | Data Type | Description |
+| --- | --- | --- |
+| xy | Point | (Required) The screen co-ordinates that the overlay will be displayed.  |
