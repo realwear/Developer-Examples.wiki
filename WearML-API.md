@@ -1,6 +1,6 @@
 # WearML Directives
 
-When writing a WearML script to modify a compiled application there are many options available. All the available configurable options can be edited to provide a completely customized experience to an application's users.
+When writing a WearML script to modify a compiled application there are many options avialable. All the available configurable options can be edited to provide a completely customized experiance to an application's users.
 
 # Elements
 
@@ -22,12 +22,12 @@ When writing a WearML script to modify a compiled application there are many opt
 
 At least one of these attributes must be specified to identify a component (View) that is unique for that screen across the whole package.
 
-|  Attribute | Data Type | Description |
+| Attribute | Data Type | Description |
 | --- | --- | -- |
-| id | String | A unique ID attribute for an on screen component that is not used on any other screen. |
-| text | String | A unique text attribute for an on screen component that is not used on any other screen.  |
-| content_description | String | A unique content_description attribute for an on screen component that is not used on any other screen.  |
-| type | String | A unique type attribute for an on screen component that is not used on any other screen.  |
+| id | String | A unique ID attribute for an on screen compontent that is not used on any other screen. |
+| text | String | A unique text attribute for an on screen compontent that is not used on any other screen. |
+| content_description | String | A unique content_description attribute for an on screen compontent that is not used on any other screen. |
+| type | String | A unique type attribute for an on screen compontent that is not used on any other screen. |
 
 # View Elements Attributes
 
@@ -37,29 +37,30 @@ The following options can be used on any component that exists inside an activit
 
 At least one of these attributes must be specified to identify the component (View).
 
-|  Attribute | Data Type | Description |
+| Attribute | Data Type | Description |
 | --- | --- | -- |
-| id | String | A unique ID attribute to identify the component that is not used on any other component. |
-| text | String | A text attribute to identify the component that is not used on any other component  |
-| content_description | String | A unique content_description attribute to identify the component that is not used on any other component  |
+| id | String | A unique ID attribute to identify the compontent that is not used on any other component. |
+| text | String | A text attribute to identify the compontent that is not used on any other component |
+| content_description | String | A unique content_description attribute to identify the compontent that is not used on any other component |
 
-|  Attribute | Data Type | Description |
+| Attribute | Data Type | Description |
 | --- | --- | -- |
-| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its children unless they have their own attributes defined. | 
+| root | boolean | (Optional) Can only be applied to the top most View element. The root’s attributes are applied to all of its View decedents unless they have their own attributes defined. | 
 | speech_command | String | (Optional) Defines the source to use for the speech command for the component. See [available options](#speech_command-options). |
-| overlay_show_number | String (yes/no) | (Optional) Turns the numeric indexing overlays on or off. (default: yes)  |
+| overlay_show_number | String (yes/no) | (Optional) Turns the numeric indexing overlays on or off. (default: yes) |
 | overlay_show_text | String (yes/no) | (Optional) Turns the text overlay on or off. (default: no) |
 | overlay_persists | String (yes/no) | (Optional) Sets if the numeric index and/or text overlay will always be shown. (default = no) |
 | overlay_orientation | String | (Optional) Specifies the orientation of the text overlay relative to the numeric index overlay. See [available options](#overlay_orientation-options). |
-| overlay_background_color | String | (Optional) Specifies background color (Hex) of the overlay. |
-| overlay_text_color | String | (Optional) Specifies text color (Hex) for the overlay. |
-| overlay_border_color |String | (Optional) Specifies border color (Hex) for the overlay.  |
-| overlay_anchor | Point (x,y) | (Optional) Sets the anchor point horizontally and vertically.  Each value is specified as a percentage. 0 anchors to top/left edge of the element and 100 anchors to bottom/right edge of the element. |
-| overlay_show_dot | String (yes/no)  | (Optional) Specifies that an overlay dot should be displayed to indicate a voice command. (default: no)  |
-| overlay_show_icon | String (yes/no)  | (Optional) Specifies that an microphone overlay icon should be displayed next to the text overlay to indicate a voice command.. (default: no)  |
+| overlay_background_color | String | (Optional) Specifies background color (Hex with #) of the overlay. |
+| overlay_text_color | String | (Optional) Specifies text color (Hex with #) for the overlay. |
+| overlay_border_color |String | (Optional) Specifies border color (Hex with #) for the overlay. |
+| overlay_anchor | Point (x,y) | (Optional) Sets the anchor point horizontally and vertically. Each value is specified as a percentage. 0 anchors to top/left edge of the element and 100 anchors to bottom/right edge of the element. |
+| overlay_offset | Point (x,y) | (Optional) |
+| overlay_show_dot | String (yes/no) | (Optional) Specifies that an overlay dot should be displayed to indicate a voice command. (default: no) |
+| overlay_show_icon | String (yes/no) | (Optional) Specifies that an microphone overlay icon should be displayed next to the text overlay to indicate a voice command.. (default: no) |
 | hf_scroll | String | (Optional) Specifies that head-tracked scrolling should be turned on the the view, and the scrolling activity should be directed at the UI element. See [available options](#hf_scroll-options). |
 | text_field | String | (Optional) Characterises a text-field to tell WearHF what form of data entry should be used. See [available options](#text_field-options).
-| barcode | String | (Optional) Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcode. (default: any)  See [available options](#barcode-options). |
+| barcode | String | (Optional) Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcode. (default: any) See [available options](#barcode-options). |
 | global_commands | boolean | (Optional) Sets whether global commands should be enabled ('show help, navigate back, navigate home', etc…). |
 | broadcast_results | boolean | (Optional) Tells WearHF to broadcast ASR results via a SPEECH_EVENT. See [Speech Recognizer Example](https://github.com/realwear/Developer-Examples/wiki/Speech-Recognizer#reacting-to-voice-command-triggers) for more details. |
 
@@ -71,7 +72,6 @@ If speech_command is left blank the voice command will be disabled for the compo
 | --- | --- |
 | text | Use the string in the `text` attribute for the speech command. |
 | content_description | Use the string in the `content_description` attribute for the speech command. |
-| no | Disable speech command for the element. |
 
 Any other value will set the voice command to the entered value.
 
@@ -107,7 +107,7 @@ Any other value will set the voice command to the entered value.
 | Option | Description |
 | --- | --- |
 | any | Allow the barcode scanner to scan any supported barcode types. |
-| qr | Limit the barcode scanner to only scan QR type barcodes.  |
+| qr | Limit the barcode scanner to only scan QR type barcodes. |
 | code128 | Limit the barcode scanner to only scan Code 128 symbology barcodes. |
 | upc | Limit the barcode scanner to only scan Universal Product Code symbology barcodes. |
 | ean | Limit the barcode scanner to only scan EAN symbology barcodes. |
@@ -118,6 +118,6 @@ The following settings will only effect floating nodes.
 
 A floating node is one that does not correspond to an item in the UI tree. A floating node represents a mouse click at a particular point on the screen.
 
-|  Attribute | Data Type | Description |
+| Attribute | Data Type | Description |
 | --- | --- | --- |
-| xy | Point | (Required) The screen co-ordinates that the overlay will be displayed.  |
+| xy | Point | (Required) The screen cordinates that the overlay will be displayed. |
