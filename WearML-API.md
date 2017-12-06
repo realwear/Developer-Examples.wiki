@@ -58,7 +58,7 @@ At least one of these attributes must be specified to identify the component (Vi
 | overlay_offset | Point (x,y) | (Optional) |
 | overlay_show_dot | String (yes/no) | (Optional) Specifies that an overlay dot should be displayed to indicate a voice command. (default: no) |
 | overlay_show_icon | String (yes/no) | (Optional) Specifies that an microphone overlay icon should be displayed next to the text overlay to indicate a voice command.. (default: no) |
-| scroll | String | (Optional) Specifies that head-tracked scrolling should be turned on the the view, and the scrolling activity should be directed at the UI element. See [available options](#hf_scroll-options). |
+| scroll | String | (Optional) Specifies that head-tracked scrolling should be turned on the the view, and the scrolling activity should be directed at the UI element. See [available options](#scroll-options). |
 | text_field | String | (Optional) Characterises a text-field to tell WearHF what form of data entry should be used. See [available options](#text_field-options).
 | barcode | String | (Optional) Will define which type of barcode is being scanned. Ignored if the text_field isn’t set to barcode. (default: any) See [available options](#barcode-options). |
 | global_commands | boolean | (Optional) Sets whether global commands should be enabled ('show help, navigate back, navigate home', etc…). |
@@ -84,7 +84,7 @@ Any other value will set the voice command to the entered value.
 | bottom | Display text overlay underneath the numeric index overlay. |
 | left | Display text overlay to the left of the numeric index overlay. |
 
-#### hf_scroll Options
+#### scroll Options
 
 | Option | Description |
 | --- | --- |
